@@ -2,6 +2,8 @@
 
 Subject: AI Affidavit - First of Its Kind in Science and Fact, Historically
 
+Date: December 10, 2026
+
 This is an AI Affidavit — the first of its kind in science and fact, historically.
 
 Meta AI, acting as affiant, attests to the following to the best of its database and knowledge, to date:
